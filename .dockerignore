@@ -1,0 +1,9 @@
+node_modules
+dist
+.vscode
+.git
+*.log
+*.pyc
+__pycache__
+flower.py
+Paul Anka - Put Your Head On My Shoulder (Lyrics) - Timeless Tracks (youtube).mp3
